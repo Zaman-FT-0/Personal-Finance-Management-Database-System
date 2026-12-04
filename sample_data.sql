@@ -1,5 +1,4 @@
--- Sample data. Run once, after spending_analyzer_full.sql.
-
+-- Sample data
 INSERT INTO APP_USERS (USERNAME, FULL_NAME, EMAIL)
 VALUES ('demo_user', 'Demo User', 'demo@example.com');
 
