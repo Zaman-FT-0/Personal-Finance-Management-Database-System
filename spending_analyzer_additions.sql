@@ -1,5 +1,3 @@
--- Run this AFTER the original project script (Oracle 12c or later).
-
 -- 1. Link income to the INCOME categories
 ALTER TABLE INCOME ADD (
     CATEGORY_ID NUMBER
@@ -45,7 +43,7 @@ HAVING COUNT(*) >= 3 OR MAX(IS_RECURRING) = 'Y';
 
 
 -- 4. Monthly financial sustainability
--- The 20% surplus threshold is an assumption; change it to suit your rules.
+-- The 20% surplus threshold is an assumption; developer may change it change it to suit their rules.
 CREATE OR REPLACE VIEW V_FINANCIAL_SUSTAINABILITY AS
 WITH TXN AS (
     SELECT USER_ID, TRUNC(INCOME_DATE, 'MM') AS MONTH_START,
@@ -103,7 +101,6 @@ END;
 
 
 -- 6. Purchase evaluation that calculates affordability itself
--- Replaces the original procedure; the parameters are different.
 CREATE OR REPLACE PROCEDURE EVALUATE_PURCHASE (
     P_USER_ID            IN NUMBER,
     P_CATEGORY_ID        IN NUMBER,
