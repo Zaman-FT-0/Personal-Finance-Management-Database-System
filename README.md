@@ -1,6 +1,6 @@
 # Spending Analyzer – Personal Finance Management Database System
 
-A database-driven personal finance management system developed using **Oracle SQL and Oracle APEX** as a mini project for CSE302 – Database Systems at East West University.
+A database-driven personal finance management system developed using **Oracle SQL and Oracle APEX**
 
 ## Project Overview
 
