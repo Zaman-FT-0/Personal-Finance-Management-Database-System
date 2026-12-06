@@ -135,6 +135,8 @@ This inserts demonstration records for testing the database functionality.
 ```sql
 https://oracleapex.com/ords/r/spending_analyzer/spending-analyzer-setup/login?session=111086796091942
 ```
+Username: ZIN
+Password: 2025-3-60-125Fzt
 
 The database was tested using sample records and application operations.
 
