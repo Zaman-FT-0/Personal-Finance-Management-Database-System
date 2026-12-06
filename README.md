@@ -132,6 +132,10 @@ This inserts demonstration records for testing the database functionality.
 
 ## Testing
 
+```sql
+https://oracleapex.com/ords/r/spending_analyzer/spending-analyzer-setup/login?session=111086796091942
+```
+
 The database was tested using sample records and application operations.
 
 The following functionalities were validated:
